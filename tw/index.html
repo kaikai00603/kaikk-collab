@@ -17,23 +17,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap">
 <style>
-/* 版面概念：凱的交通資訊表（米色底、虛線框）延伸成整頁的旅行手帳；玫瑰色當品牌色，青綠只給按鈕 */
+/* 版面概念：凱的交通資訊表（淺膚粉底、虛線框）延伸成整頁的旅行手帳；玫瑰色當品牌色，青綠只給按鈕 */
 :root{
-  --bg:#fbf8f4; --paper:#f7f2eb; --line:#f0dcc3; --ink:#3a3331; --muted:#7a6e6a;
+  --bg:#fdf7f4; --paper:#faefea; --line:#f0d6cc; --ink:#3a3331; --muted:#7a6e6a;
   --rose:#c6978f; --rose-ink:#9c6a61; --teal:#008c8c; --teal-bright:#00c9c9; --on-teal:#ffffff;
-  --ph:#ece4da; --ph-ink:#9a8c84; --card:#ffffff; --shadow:0 1px 2px rgba(58,51,49,.06),0 6px 20px rgba(58,51,49,.06);
+  --ph:#f3e4de; --ph-ink:#9a8c84; --card:#ffffff; --shadow:0 1px 2px rgba(58,51,49,.06),0 6px 20px rgba(58,51,49,.06);
   --font:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",system-ui,sans-serif;
   --hand:"Caveat","Segoe Script","Bradley Hand",cursive;
-  --r:14px; --max:1080px;
+  --r:14px; --max:1080px; color-scheme:light;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#1d1a19; --paper:#26221f; --line:#4a3f36; --ink:#f1ebe6; --muted:#b9ada6;
-  --rose:#d9a99f; --rose-ink:#e6b9b0; --teal:#2bb8b8; --teal-bright:#3fd6d6; --on-teal:#0f1f1f;
-  --ph:#332d29; --ph-ink:#9c8f87; --card:#24201e; --shadow:0 1px 2px rgba(0,0,0,.3); color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#1d1a19; --paper:#26221f; --line:#4a3f36; --ink:#f1ebe6; --muted:#b9ada6;
-  --rose:#d9a99f; --rose-ink:#e6b9b0; --teal:#2bb8b8; --teal-bright:#3fd6d6; --on-teal:#0f1f1f;
-  --ph:#332d29; --ph-ink:#9c8f87; --card:#24201e; --shadow:0 1px 2px rgba(0,0,0,.3); color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:104px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -241,7 +233,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
 
 <section class="values" aria-labelledby="values-h">
   <div class="wrap">
-    <div class="sec-head"><p class="hand">Why Kai</p><h2 id="values-h">合作可以拿到什麼</h2></div>
+    <div class="sec-head"><p class="hand">Why Kai</p><h2 id="values-h">合作優勢</h2></div>
     <div class="value-grid">
       <article class="value">
         <h3>搜尋找得到的長文</h3>
