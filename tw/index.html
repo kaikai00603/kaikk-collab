@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>凱的日本食尚日記｜品牌合作</title>
+<meta name="description" content="凱的日本食尚日記（kaikk.tw）品牌合作與媒體資料：部落格開箱、FB／IG 社群、Reels 短影音、飯店與行程體驗、優惠券導購。">
+<link rel="canonical" href="https://collab.kaikk.tw/tw/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://collab.kaikk.tw/tw/">
+<meta name="theme-color" content="#c6978f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="凱的日本食尚日記｜品牌合作">
+<meta property="og:description" content="日本旅遊、美食、藥妝、優惠券懶人包。部落格、FB、IG、Reels 合作方案與代表作品。">
+<meta property="og:url" content="https://collab.kaikk.tw/tw/">
+<!-- og:image：等形象照到了再補 /assets/img/og.jpg（1200x630） -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap">
+<style>
+/* 版面概念：凱的交通資訊表（米色底、虛線框）延伸成整頁的旅行手帳；玫瑰色當品牌色，青綠只給按鈕 */
+:root{
+  --bg:#fbf8f4; --paper:#f7f2eb; --line:#f0dcc3; --ink:#3a3331; --muted:#7a6e6a;
+  --rose:#c6978f; --rose-ink:#9c6a61; --teal:#008c8c; --teal-bright:#00c9c9; --on-teal:#ffffff;
+  --ph:#ece4da; --ph-ink:#9a8c84; --card:#ffffff; --shadow:0 1px 2px rgba(58,51,49,.06),0 6px 20px rgba(58,51,49,.06);
+  --font:"PingFang TC","Noto Sans TC","Microsoft JhengHei","Heiti TC",system-ui,sans-serif;
+  --hand:"Caveat","Segoe Script","Bradley Hand",cursive;
+  --r:14px; --max:1080px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1d1a19; --paper:#26221f; --line:#4a3f36; --ink:#f1ebe6; --muted:#b9ada6;
+  --rose:#d9a99f; --rose-ink:#e6b9b0; --teal:#2bb8b8; --teal-bright:#3fd6d6; --on-teal:#0f1f1f;
+  --ph:#332d29; --ph-ink:#9c8f87; --card:#24201e; --shadow:0 1px 2px rgba(0,0,0,.3); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1d1a19; --paper:#26221f; --line:#4a3f36; --ink:#f1ebe6; --muted:#b9ada6;
+  --rose:#d9a99f; --rose-ink:#e6b9b0; --teal:#2bb8b8; --teal-bright:#3fd6d6; --on-teal:#0f1f1f;
+  --ph:#332d29; --ph-ink:#9c8f87; --card:#24201e; --shadow:0 1px 2px rgba(0,0,0,.3); color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--font);-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.3;text-wrap:balance;margin:0}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:56px}
+.sec-head{display:grid;gap:6px;margin-bottom:28px}
+.hand{font-family:var(--hand);font-weight:600;color:var(--rose-ink);font-size:1.45rem;line-height:1}
+.sec-head h2{font-size:1.6rem;letter-spacing:.02em}
+.sec-head p{color:var(--muted);max-width:40em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--teal);transition:transform .15s,background .15s}
+.btn-main{background:var(--teal);color:var(--on-teal)}
+.btn-main:hover{background:var(--teal-bright);border-color:var(--teal-bright)}
+.btn-sub{color:var(--teal);background:transparent}
+.btn:active{transform:scale(.98)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.todo{display:inline-block;background:var(--ph);color:var(--ph-ink);border-radius:6px;padding:0 .4em;font-size:.88em}
+.ph{background:var(--ph);color:var(--ph-ink);display:grid;place-items:center;text-align:center;font-size:.9rem;border-radius:var(--r)}
+
+/* 預覽提示列：上線前刪掉 */
+.draft-note{background:var(--rose);color:#fff;font-size:.85rem;text-align:center;padding:6px 16px}
+
+/* 選單 */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:12px;min-height:56px}
+.brand{font-weight:800;text-decoration:none;white-space:nowrap;font-size:1rem}
+.brand span{color:var(--rose-ink)}
+.nav-links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav-links a{text-decoration:none;font-size:.92rem;padding:6px 10px;border-radius:8px;white-space:nowrap}
+.nav-links a:hover{background:var(--paper)}
+.lang{display:flex;gap:2px;font-size:.82rem;border:1px solid var(--line);border-radius:999px;padding:2px}
+.lang a,.lang span{padding:2px 9px;border-radius:999px;text-decoration:none}
+.lang [aria-current]{background:var(--rose);color:#fff}
+.lang .soon{color:var(--muted);opacity:.6}
+@media (max-width:560px){.nav .wrap{flex-wrap:wrap;row-gap:0;padding-top:6px}.lang{margin-left:auto}.nav-links{order:3;width:100%;margin-left:0;justify-content:space-between;border-top:1px dashed var(--line)}.nav-links a{flex:1;text-align:center;padding:8px 4px}}
+
+/* 首屏 */
+.hero{padding-block:36px 48px}
+.hero .wrap{display:grid;gap:28px;align-items:center}
+.hero h1{font-size:clamp(2rem,7vw,3.2rem);letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--rose-ink)}
+.hero .lead{font-size:1.08rem;color:var(--muted);margin-top:14px;max-width:30em}
+.hero .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.hero .tags span{font-size:.82rem;border:1px dashed var(--rose);color:var(--rose-ink);border-radius:999px;padding:2px 10px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-photo{position:relative;max-width:420px;width:100%;justify-self:center}
+.hero-photo .ph,.hero-photo img{aspect-ratio:4/5;width:100%;border-radius:22px;object-fit:cover}
+.hero-photo .stamp{position:absolute;left:-10px;bottom:22px;background:var(--card);border:2px dashed var(--line);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow);font-size:.85rem;line-height:1.4}
+.hero-photo .stamp b{display:block;font-size:1.1rem}
+@media (min-width:820px){.hero .wrap{grid-template-columns:1.15fr .85fr}.hero{padding-block:64px 72px}}
+
+/* 合作價值 */
+.values{background:var(--paper)}
+.value-grid{display:grid;gap:14px}
+.value{background:var(--card);border-radius:var(--r);padding:22px;display:grid;gap:8px;box-shadow:var(--shadow)}
+.value h3{font-size:1.12rem}
+.value p{color:var(--muted)}
+@media (min-width:760px){.value-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* 數據 */
+.stats-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.stat{border:2px dashed var(--line);border-radius:var(--r);padding:18px 16px;display:grid;gap:4px;background:var(--card)}
+.stat .num{font-size:clamp(1.6rem,6vw,2.2rem);font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.stat .num .unit{font-size:.55em;font-weight:700;margin-left:2px}
+.stat .label{font-weight:700}
+.stat .src{font-size:.78rem;color:var(--muted);line-height:1.5}
+.stat.pending .num{color:var(--ph-ink)}
+.period{margin-top:14px;font-size:.85rem;color:var(--muted)}
+@media (min-width:760px){.stats-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* Logo 牆 */
+.logos{background:var(--paper)}
+.logo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.logo-grid li{list-style:none}
+.logo-grid .ph{aspect-ratio:3/2;font-size:.78rem;background:var(--card);border:1px dashed var(--line)}
+.logo-grid img{aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px;width:100%;box-shadow:var(--shadow)}
+@media (min-width:640px){.logo-grid{grid-template-columns:repeat(6,1fr)}}
+@media (min-width:900px){.logo-grid{grid-template-columns:repeat(7,1fr)}}
+ul.logo-grid{padding:0;margin:0}
+
+/* 作品 */
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px;scrollbar-width:thin}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+.works-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr))}
+.work{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.work img{aspect-ratio:16/9;width:100%;object-fit:cover;background:var(--ph)}
+.work .body{padding:14px 16px 16px;display:grid;gap:8px;flex:1;align-content:start;min-width:0}
+.work .cat{font-size:.78rem;color:var(--rose-ink);font-weight:700;letter-spacing:.04em}
+.work h3{font-size:1rem;line-height:1.5}
+.work a.more{margin-top:auto;font-size:.88rem;font-weight:700;color:var(--teal);text-decoration:none}
+.work a.more:hover{text-decoration:underline}
+.works-more{display:flex;justify-content:center;margin-top:20px}
+.videos{margin-top:36px;display:grid;gap:16px}
+.vbox{border:2px dashed var(--line);border-radius:var(--r);padding:18px;display:grid;gap:10px}
+.vbox h3{font-size:1.05rem}
+.vlist{margin:0;padding-left:1.3em;display:grid;gap:10px}
+.vlist a{font-weight:700;color:var(--teal);text-decoration:none}
+.vlist a:hover{text-decoration:underline}
+.vlist .views{display:block;font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.vsrc{font-size:.78rem;color:var(--muted)}
+@media (min-width:760px){.videos{grid-template-columns:1fr 1fr}}
+
+/* 方案 */
+.plans{background:var(--paper)}
+.plan-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.plan{background:var(--card);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow)}
+.plan h3{font-size:1.18rem}
+.plan .for{font-size:.88rem;color:var(--muted)}
+.plan .for b{color:var(--rose-ink)}
+.plan ul{margin:0;padding-left:1.15em;display:grid;gap:4px}
+.plan .btn{margin-top:auto;align-self:flex-start;min-height:40px;font-size:.92rem;padding:0 18px}
+.plan-note{margin-top:18px;font-size:.9rem;color:var(--muted)}
+
+/* 關於 */
+.about .wrap{display:grid;gap:24px;align-items:center}
+.about .ph,.about img{aspect-ratio:4/3;width:100%;border-radius:var(--r);object-fit:cover}
+.about-text{display:grid;gap:14px;max-width:36em}
+.about-text h2{font-size:1.6rem}
+@media (min-width:820px){.about .wrap{grid-template-columns:.9fr 1.1fr;gap:44px}}
+
+/* 經驗、優勢、產業、交付 */
+.facts{background:var(--paper)}
+.fact-grid{display:grid;gap:14px}
+.fact{background:var(--card);border-radius:var(--r);padding:22px;display:grid;gap:10px;align-content:start;min-width:0}
+.fact h3{font-size:1.1rem;display:flex;gap:8px;align-items:baseline}
+.fact h3 .hand{font-size:1.15rem}
+.fact ul{margin:0;padding-left:1.15em;display:grid;gap:6px}
+.fact li b{font-weight:700}
+.pills{display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none;margin:0}
+.pills li{border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.9rem;background:var(--bg)}
+@media (min-width:760px){.fact-grid{grid-template-columns:1fr 1fr}}
+
+/* 聯絡 */
+.contact .wrap{display:grid;gap:28px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.links a,.links span{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;text-decoration:none;font-size:.92rem;background:var(--card)}
+.links a:hover{border-color:var(--rose)}
+.mail{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.mail code{font:inherit;font-weight:700;user-select:all}
+.mail button{font:inherit;font-size:.82rem;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:2px 10px;cursor:pointer}
+.tips{margin:16px 0 0;padding-left:1.15em;color:var(--muted);font-size:.92rem;display:grid;gap:2px}
+form{background:var(--card);border:2px dashed var(--line);border-radius:var(--r);padding:20px;display:grid;gap:14px}
+.row2{display:grid;gap:14px}
+@media (min-width:600px){.row2{grid-template-columns:1fr 1fr}}
+label{display:grid;gap:4px;font-weight:700;font-size:.92rem}
+label .req{color:var(--rose-ink);font-weight:400}
+input,select,textarea{font:inherit;font-weight:400;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--rose);outline:none}
+textarea{min-height:130px;resize:vertical}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.form-foot small{color:var(--muted)}
+.form-msg{border-radius:10px;padding:10px 14px;font-size:.95rem}
+.form-msg.ok{background:color-mix(in srgb,var(--teal) 14%,var(--card))}
+.form-msg.err{background:color-mix(in srgb,var(--rose) 22%,var(--card))}
+@media (min-width:900px){.contact .wrap{grid-template-columns:.85fr 1.15fr;align-items:start}}
+
+footer{border-top:1px solid var(--line);padding-block:28px;font-size:.85rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<div class="draft-note">預覽版｜凱確認後才上線</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">凱的<span>日本食尚日記</span></a>
+    <nav class="nav-links" aria-label="頁面選單">
+      <a href="#plans">合作方案</a>
+      <a href="#works">代表作品</a>
+      <a href="#contact">聯絡合作</a>
+    </nav>
+    <div class="lang" aria-label="語言">
+      <a href="/tw/" aria-current="page" lang="zh-Hant">中</a>
+      <span class="soon" title="準備中" lang="en">EN</span>
+      <span class="soon" title="準備中" lang="ja">日</span>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="hand">Kai's Japan food diary</p>
+      <h1>凱的<em>日本食尚日記</em></h1>
+      <p class="lead">寫給要去日本的台灣旅客：吃什麼、住哪裡、怎麼買比較划算、交通怎麼搭。部落格、FB、IG 一起發，讓品牌出現在大家排行程的時候。</p>
+      <div class="tags"><span>日本旅遊</span><span>美食</span><span>飯店住宿</span><span>藥妝美妝</span><span>優惠券懶人包</span><span>3C・穿搭</span></div>
+      <div class="ctas">
+        <a class="btn btn-main" href="#contact">聯絡合作</a>
+        <a class="btn btn-sub" href="#works">看作品</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="/assets/img/kai-portrait.webp" alt="凱的形象照" width="800" height="1000" fetchpriority="high" decoding="async">
+      <div class="stamp"><b>kaikk.tw</b>已發佈 1,797 篇文章</div>
+    </div>
+  </div>
+</section>
+
+<section class="values" aria-labelledby="values-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="hand">Why Kai</p><h2 id="values-h">合作可以拿到什麼</h2></div>
+    <div class="value-grid">
+      <article class="value">
+        <h3>搜尋找得到的長文</h3>
+        <p>部落格文章照搜尋關鍵字規劃標題和段落，旅客出發前查行程、住宿、優惠時會看到。文章一直放在網站上，曝光不會只停在發文那幾天。</p>
+      </article>
+      <article class="value">
+        <h3>細節寫到讀者用得上</h3>
+        <p>價格、營業時間、交通路線、優惠券怎麼領，都寫清楚並附上地圖。讀者看完就知道怎麼去、怎麼買，比較願意真的走一趟。</p>
+      </article>
+      <article class="value">
+        <h3>一次體驗，多平台發</h3>
+        <p>同一趟採訪可以拆成部落格長文、FB 粉專與社團貼文、IG 多圖和 Reels 短影音，照片和影片都是凱自己拍、自己剪。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-labelledby="stats-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="hand">Numbers</p><h2 id="stats-h">自媒體數據</h2></div>
+    <div class="stats-grid">
+      <div class="stat"><span class="num"><span data-stat="ga_views">166.9</span><span class="unit">萬</span></span><span class="label">網站瀏覽量</span><span class="src">GA4 近一年網頁瀏覽，平均每月約 <span data-stat="ga_views_month">13.9</span> 萬</span></div>
+      <div class="stat"><span class="num"><span data-stat="gsc_impr">1,900</span><span class="unit">萬</span></span><span class="label">Google 搜尋曝光</span><span class="src">Search Console 近一年，點擊 <span data-stat="gsc_clicks">69.9</span> 萬次</span></div>
+      <div class="stat"><span class="num"><span data-stat="social_total">12.9</span><span class="unit">萬</span></span><span class="label">社群追蹤</span><span class="src">FB 粉專 <span data-stat="fb">11</span> 萬・IG <span data-stat="ig">1.5</span> 萬・YouTube <span data-stat="yt">4,200</span></span></div>
+      <div class="stat"><span class="num"><span data-stat="posts">1,797</span><span class="unit">篇</span></span><span class="label">文章總數</span><span class="src">kaikk.tw 已發佈文章</span></div>
+    </div>
+    <p class="period">數據期間：<span data-stat="period">2025-12-06 至 2026-12-06</span>（近一年）・更新於 <span data-stat="updated">2026-12-07</span></p>
+  </div>
+</section>
+
+<section class="logos" aria-labelledby="logos-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="hand">Worked with</p><h2 id="logos-h">合作足跡</h2></div>
+    <ul class="logo-grid">
+      <li><img src="/assets/img/logos/sulwhasoo.webp" alt="雪花秀 Sulwhasoo" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/ysl.webp" alt="YSL" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/lancome.webp" alt="Lancôme" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/sk2.webp" alt="SK-II" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/wella.webp" alt="Wella" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/lululun.webp" alt="LuLuLun" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/treehut.webp" alt="Tree Hut" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/daiso-threeppy.webp" alt="DAISO THREEPPY" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/dw.webp" alt="Daniel Wellington" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/playboy.webp" alt="Playboy Bunny" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/charles-keith.webp" alt="Charles & Keith" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/airasia.webp" alt="AirAsia" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/vivo.webp" alt="vivo" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/liontravel.webp" alt="雄獅旅遊" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/asus.webp" alt="ASUS" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/carrefour.webp" alt="家樂福 Carrefour" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/happygo.webp" alt="HAPPY GO" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/neoflam.webp" alt="NEOFLAM" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/starlux.webp" alt="星宇航空" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/beckmann.webp" alt="Beckmann" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/roborock.webp" alt="roborock" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/departure.webp" alt="departure 旅行趣" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/rakuten.webp" alt="樂天 Rakuten" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/justdiamond.webp" alt="just diamond" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/parisian.webp" alt="澳門巴黎人" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/cuvee-j2.webp" alt="Cuvée J2 Hôtel Osaka" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/justsleep.webp" alt="Just Sleep 大阪心齋橋" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/eastin.webp" alt="Eastin Grand Hotel" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/movenpick.webp" alt="Mövenpick Sukhumvit 15" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/k.webp" alt="澳門卡爾拉格斐酒店 Karl Lagerfeld" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/grand-lisboa-palace.webp" alt="上葡京" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/grand-hotel.webp" alt="圓山大飯店" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/hyatt-regency.webp" alt="Hyatt Regency" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/sheraton-grand.webp" alt="台北喜來登大飯店" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/howard.webp" alt="福華大飯店" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/plum.webp" alt="關島椿塔飯店 The Tsubaki Tower" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/renaissance.webp" alt="Renaissance Bangkok" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/mgm.webp" alt="澳門美高梅 MGM" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/candeo.webp" alt="Candeo Hotels" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/shangri-la-far-eastern.webp" alt="台北遠東香格里拉" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/le-meridien.webp" alt="台北寒舍艾美" width="240" height="240" loading="lazy" decoding="async"></li>
+      <li><img src="/assets/img/logos/grand-hyatt.webp" alt="Grand Hyatt" width="240" height="240" loading="lazy" decoding="async"></li>
+    </ul>
+    <p class="period">美妝、3C、旅遊、航空、飯店，部分合作品牌</p>
+  </div>
+</section>
+
+<section class="works" id="works" aria-labelledby="works-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="hand">Selected works</p><h2 id="works-h">代表作品</h2><p>點分類看不同類型的文章。每篇都是凱實際去過、住過、吃過才寫的。</p></div>
+    <div class="chips" role="group" aria-label="作品分類">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" type="button" data-filter="hotel" aria-pressed="false">飯店住宿</button>
+      <button class="chip" type="button" data-filter="food" aria-pressed="false">美食</button>
+      <button class="chip" type="button" data-filter="trip" aria-pressed="false">景點行程</button>
+      <button class="chip" type="button" data-filter="shop" aria-pressed="false">購物優惠</button>
+      <button class="chip" type="button" data-filter="air" aria-pressed="false">航空機場</button>
+      <button class="chip" type="button" data-filter="tw" aria-pressed="false">台灣</button>
+    </div>
+    <div class="works-grid" id="works-grid">
+      <article class="work" data-cat="trip hotel air"><img src="/assets/img/works/hoshino-starlux-hokkaido.webp" alt="北海道星野度假村與星宇航空五日遊封面" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">景點行程・北海道</span><h3>北海道星野×星宇五日遊：TOMAMU、OMO7旭川、旭山動物園</h3><a class="more" href="https://kaikk.tw/hoshino-starlux-hokkaido/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="hotel"><img src="/assets/img/works/hoshino-tomamu-resort.webp" alt="星野TOMAMU度假村開箱封面" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">飯店住宿・北海道</span><h3>星野TOMAMU度假村開箱：RISONARE套房、雲海平台、水之教堂</h3><a class="more" href="https://kaikk.tw/hoshino-tomamu-resort/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="air"><img src="/assets/img/works/starlux-t2-lounge.webp" alt="桃園機場第二航廈星宇貴賓室" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">航空機場・桃園</span><h3>桃園機場第二航廈星宇貴賓室開箱</h3><a class="more" href="https://kaikk.tw/starlux-t2-lounge/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="trip"><img src="/assets/img/works/2026-tottori-shyanshyan.webp" alt="鳥取鏘鏘祭傘舞" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">景點行程・鳥取</span><h3>2026鳥取鏘鏘祭體驗：跟台灣交流團一起上街傘舞</h3><a class="more" href="https://kaikk.tw/2026-tottori-shyanshyan/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="shop"><img src="/assets/img/works/coupon-japan.webp" alt="日本電器行藥妝店優惠券懶人包封面" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">購物優惠・日本</span><h3>日本電器行、藥妝店優惠券懶人包（2026退稅新制）</h3><a class="more" href="https://kaikk.tw/coupon-japan/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="food tw"><img src="/assets/img/works/fullmoonhotpot-beitou2.webp" alt="北投丰明殿火鍋" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">美食・台北</span><h3>北投丰明殿火鍋：牛奶鍋、現撈紅蟳</h3><a class="more" href="https://kaikk.tw/fullmoonhotpot-beitou2/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="hotel"><img src="/assets/img/works/omo7-asahikawa.webp" alt="OMO7旭川客房" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">飯店住宿・北海道</span><h3>OMO7旭川 by 星野集團開箱：房間、大浴場、夜聖代</h3><a class="more" href="https://kaikk.tw/omo7-asahikawa/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="trip"><img src="/assets/img/works/takachiho-gorge.webp" alt="高千穗峽划船" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">景點行程・宮崎</span><h3>九州高千穗峽一日遊：划船近看真名井瀑布</h3><a class="more" href="https://kaikk.tw/takachiho-gorge/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="hotel"><img src="/assets/img/works/sutton-hotel-hakata-city.webp" alt="福岡博多善騰飯店客房" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">飯店住宿・福岡</span><h3>Sutton Hotel Hakata City 博多善騰飯店開箱</h3><a class="more" href="https://kaikk.tw/sutton-hotel-hakata-city/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="food"><img src="/assets/img/works/sai-dining-kobe.webp" alt="神戶牛鐵板燒彩SAI-DINING" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">美食・神戶</span><h3>神戶三宮 彩 SAI-DINING：A5神戶牛鐵板燒午餐</h3><a class="more" href="https://kaikk.tw/sai-dining-kobe/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="shop air"><img src="/assets/img/works/fuk-taxfree.webp" alt="福岡機場免稅店" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">購物優惠・福岡</span><h3>福岡機場免稅必買攻略，附95折優惠券</h3><a class="more" href="https://kaikk.tw/fuk-taxfree/" target="_blank" rel="noopener">看文章</a></div></article>
+      <article class="work" data-cat="tw"><img src="/assets/img/works/cradle-of-life-bed-taipei.webp" alt="生活搖籃床墊寢具館台北松隆店" width="640" height="360" loading="lazy" decoding="async"><div class="body"><span class="cat">台灣・生活</span><h3>生活搖籃床墊寢具館台北松隆店：孝親床墊挑選</h3><a class="more" href="https://kaikk.tw/cradle-of-life-bed-taipei/" target="_blank" rel="noopener">看文章</a></div></article>
+    </div>
+    <div class="works-more"><button class="btn btn-sub" type="button" id="works-toggle" aria-expanded="false">看更多作品</button></div>
+
+    <div class="videos">
+      <div class="vbox">
+        <h3>短影音（Reels）</h3>
+        <ol class="vlist"><li><a href="https://www.instagram.com/reel/DV0AtY2EUlv/" target="_blank" rel="noopener">大創追蹤器，追蹤行李箱超好用</a><span class="views">298.6 萬 次觀看</span></li><li><a href="https://www.instagram.com/reel/DQ9ExAxEQe9/" target="_blank" rel="noopener">JCB 白金卡免費機場貴賓室實測</a><span class="views">105.7 萬 次觀看</span></li><li><a href="https://www.instagram.com/reel/DRbN6VuETxo/" target="_blank" rel="noopener">LV Sarah 長夾，從日本、加拿大找到美國</a><span class="views">117.8 萬 次觀看</span></li></ol><p class="vsrc">IG 精選短影音，觀看次數 2026-12-07 查詢</p>
+      </div>
+      <div class="vbox">
+        <h3>長影音（YouTube）</h3>
+        <ol class="vlist"><li><a href="https://www.youtube.com/watch?v=PRBjNrOqwsw" target="_blank" rel="noopener">IKEA SKADIS 洞洞板房間收納改造</a><span class="views">13 萬 次觀看</span></li><li><a href="https://www.youtube.com/watch?v=SOtleXoNDzo" target="_blank" rel="noopener">西日本 JR PASS 兌換、新幹線劃位教學</a><span class="views">6.3 萬 次觀看</span></li><li><a href="https://www.youtube.com/watch?v=Sv9-qWD5LtQ" target="_blank" rel="noopener">關西機場到京都 HARUKA 電子車票教學</a><span class="views">5.7 萬 次觀看</span></li></ol><p class="vsrc">YouTube 觀看次數最高的 3 支，2026-12-07 查詢</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="plans" id="plans" aria-labelledby="plans-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="hand">Packages</p><h2 id="plans-h">合作方案</h2><p>下面是常見的做法，可以單選，也可以組合成整合方案。</p></div>
+    <div class="plan-grid">
+      <article class="plan">
+        <h3>部落格開箱文</h3>
+        <p class="for"><b>適合</b>　餐廳、飯店、景點、商品</p>
+        <ul>
+          <li>實際體驗後寫成一篇完整長文</li>
+          <li>自己拍的照片，附價格、營業時間、交通資訊和地圖</li>
+          <li>標題與段落照搜尋關鍵字規劃</li>
+          <li>FB 粉專同步推廣一則</li>
+        </ul>
+        <a class="btn btn-sub" href="#contact" data-plan="部落格開箱文">詢問這個方案</a>
+      </article>
+      <article class="plan">
+        <h3>社群貼文曝光</h3>
+        <p class="for"><b>適合</b>　新品上市、限時活動、優惠檔期</p>
+        <ul>
+          <li>FB 粉專或 IG 多圖貼文</li>
+          <li>FB 社團分享（日本玩起來、我愛吃到飽）</li>
+          <li>文案用凱平常跟大家聊天的口氣寫</li>
+        </ul>
+        <a class="btn btn-sub" href="#contact" data-plan="社群貼文曝光">詢問這個方案</a>
+      </article>
+      <article class="plan">
+        <h3>Reels 短影音</h3>
+        <p class="for"><b>適合</b>　想讓畫面說話的美食、景點、商品</p>
+        <ul>
+          <li>60 秒內直式短影音，凱自己拍、自己剪</li>
+          <li>字卡清楚標出店名、價格、重點</li>
+          <li>IG、FB 同步發佈</li>
+        </ul>
+        <a class="btn btn-sub" href="#contact" data-plan="Reels 短影音">詢問這個方案</a>
+      </article>
+      <article class="plan">
+        <h3>住宿與行程體驗</h3>
+        <p class="for"><b>適合</b>　飯店、旅遊行程、觀光單位、交通票券</p>
+        <ul>
+          <li>實際入住或走完一趟行程</li>
+          <li>房型、設施、早餐、交通方式寫清楚</li>
+          <li>可搭配 Reels 和社群貼文</li>
+        </ul>
+        <a class="btn btn-sub" href="#contact" data-plan="住宿與行程體驗">詢問這個方案</a>
+      </article>
+      <article class="plan">
+        <h3>優惠券與購物導購</h3>
+        <p class="for"><b>適合</b>　藥妝店、電器行、百貨商場、機場免稅店</p>
+        <ul>
+          <li>放進凱的日本優惠券懶人包</li>
+          <li>教讀者怎麼領券、怎麼退稅、哪些品項划算</li>
+          <li>舊文更新時一起帶到最新活動</li>
+        </ul>
+        <a class="btn btn-sub" href="#contact" data-plan="優惠券與購物導購">詢問這個方案</a>
+      </article>
+    </div>
+    <p class="plan-note">費用依內容數量、時程和授權範圍另外報價。照片二次使用、廣告主授權會另外說明。</p>
+  </div>
+</section>
+
+<section class="about" aria-labelledby="about-h">
+  <div class="wrap">
+    <img src="/assets/img/kai-about.webp" alt="凱穿和服的花魁體驗照" width="1000" height="750" loading="lazy" decoding="async">
+    <div class="about-text">
+      <p class="hand">Hi, I'm Kai</p>
+      <h2 id="about-h">關於凱</h2>
+      <p>我是凱，kaikk.tw「凱的日本食尚日記」的版主。最常去日本，九州、北海道、關西、鳥取都寫過很多篇，也去過澳門、關島、越南富國島、美國西雅圖。旅行時吃的、住的、買的，回來都整理成文章跟大家分享。</p>
+      <p>寫文章的習慣是把細節寫好寫滿：多少錢、怎麼搭車、優惠券怎麼用。讀者大多是準備去日本的台灣旅客，想買得划算、吃得好、交通不踩雷，所以合作內容也會照這個方向寫，讀者看得懂、用得上，品牌也比較容易被記住。</p>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-labelledby="facts-h">
+  <div class="wrap">
+    <div class="sec-head"><p class="hand">More about the work</p><h2 id="facts-h">經驗與能力</h2></div>
+    <div class="fact-grid">
+      <article class="fact">
+        <h3>合作經驗</h3>
+        <ul>
+          <li>寫過的地區：日本九州、北海道、關西、關東、鳥取；澳門、關島、越南富國島、美國西雅圖、加拿大溫哥華</li>
+          <li>合作過的類型：飯店、航空、餐廳、景點行程、購物商場、台灣在地品牌</li>
+          <li>2024～2026 廣島觀光大使</li><li>觀光局媒體採訪團：夏威夷觀光局（2026）、廣島縣觀光聯盟（2023）、泰國觀光局（2022），另有曼谷、摩洛哥、關島×星宇航空、澳門金沙與上葡京採訪</li><li>TVBS《十點不一樣》受訪、世貿旅展東京五日攻略主講</li>
+        </ul>
+      </article>
+      <article class="fact">
+        <h3>內容優勢</h3>
+        <ul>
+          <li><b>去過才寫</b>：每篇都是凱自己的體驗</li>
+          <li><b>資訊有來源</b>：價格、營業時間、優惠內容附查證時間</li>
+          <li><b>交通寫清楚</b>：每篇都有交通資訊和地圖</li>
+          <li><b>優惠券懶人包</b>：定期更新，讀者會回來查</li>
+          <li><b>照片影片自己來</b>：拍攝、修圖、剪輯都自己做</li>
+        </ul>
+      </article>
+      <article class="fact">
+        <h3>適合的產業</h3>
+        <ul class="pills">
+          <li>日本與海外飯店</li><li>餐廳美食</li><li>觀光單位</li><li>旅遊行程與票券</li><li>航空與機場服務</li>
+          <li>藥妝美妝</li><li>電器行與百貨</li><li>旅遊周邊用品</li><li>3C</li><li>穿搭</li><li>台灣在地餐廳與生活品牌</li>
+        </ul>
+      </article>
+      <article class="fact">
+        <h3>可交付項目</h3>
+        <ul class="pills">
+          <li>部落格文章</li><li>FB 粉專貼文</li><li>FB 社團分享</li><li>IG 多圖貼文</li><li>IG／FB Reels</li>
+          <li>YouTube 影片</li><li>舊文更新置入</li><li>照片授權</li><li>廣告主授權</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap">
+    <div>
+      <div class="sec-head" style="margin-bottom:0"><p class="hand">Let's talk</p><h2 id="contact-h">聯絡合作</h2><p>填表或直接寄信都可以，凱會在 7 個工作天內回覆。</p></div>
+      <div class="mail">Email：<code id="mail-addr">kaikai00603@gmail.com</code><button type="button" id="copy-mail">複製</button></div>
+      <div class="links">
+        <a href="https://kaikk.tw/" target="_blank" rel="noopener">部落格 kaikk.tw</a>
+        <a href="https://www.instagram.com/kaikai00603/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/kaikai00603" target="_blank" rel="noopener">Facebook 粉專</a>
+        <a href="https://www.youtube.com/@kaikai00603" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <ul class="tips">
+        <li>品牌或產品簡介</li>
+        <li>想合作的平台和形式</li>
+        <li>希望上線的時間</li>
+        <li>預算範圍（方便凱提出合適的組合）</li>
+      </ul>
+    </div>
+
+    <form id="inquiry" novalidate>
+      <div class="row2">
+        <label for="f-brand">品牌名稱 <span class="req">必填</span><input id="f-brand" name="brand" required maxlength="100" autocomplete="organization"></label>
+        <label for="f-name">聯絡人 <span class="req">必填</span><input id="f-name" name="name" required maxlength="60" autocomplete="name"></label>
+      </div>
+      <label for="f-email">Email <span class="req">必填</span><input id="f-email" name="email" type="email" required maxlength="120" autocomplete="email" inputmode="email"></label>
+      <label for="f-type">合作類型
+        <select id="f-type" name="type">
+          <option value="">請選擇</option>
+          <option>部落格開箱文</option>
+          <option>社群貼文曝光</option>
+          <option>Reels 短影音</option>
+          <option>住宿與行程體驗</option>
+          <option>優惠券與購物導購</option>
+          <option>整合方案</option>
+          <option>還沒決定</option>
+        </select>
+      </label>
+      <div class="row2">
+        <label for="f-time">預計時程<input id="f-time" name="timeline" maxlength="100" placeholder="例：2027 年 2 月上線"></label>
+        <label for="f-budget">預算範圍<input id="f-budget" name="budget" maxlength="100" placeholder="例：可提供大概範圍"></label>
+      </div>
+      <label for="f-msg">需求說明 <span class="req">必填</span><textarea id="f-msg" name="message" required maxlength="3000" placeholder="品牌或產品介紹、想要的內容形式、需要的授權等"></textarea></label>
+      <div class="hp" aria-hidden="true"><label for="f-web">網站<input id="f-web" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div id="form-msg" class="form-msg" role="status" hidden></div>
+      <div class="form-foot"><button class="btn btn-main" type="submit" id="f-submit">送出詢問</button><small>表單內容只用來回覆這次合作。</small></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> 凱的日本食尚日記 kaikk.tw</span>
+    <span>凱的日本食尚日記</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var MAIL = document.getElementById('mail-addr').textContent.trim();
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // 作品分類篩選＋看更多
+  var SHOW = 6, expanded = false, current = 'all';
+  var cards = [].slice.call(document.querySelectorAll('#works-grid .work'));
+  var chips = [].slice.call(document.querySelectorAll('.chip'));
+  var toggle = document.getElementById('works-toggle');
+  function render(){
+    var matched = cards.filter(function(c){ return current === 'all' || c.dataset.cat.split(' ').indexOf(current) > -1; });
+    cards.forEach(function(c){ c.hidden = true; });
+    matched.forEach(function(c, i){ c.hidden = !expanded && i >= SHOW; });
+    var extra = matched.length - SHOW;
+    toggle.parentNode.hidden = extra <= 0;
+    toggle.textContent = expanded ? '收起' : '看更多作品（' + extra + '）';
+    toggle.setAttribute('aria-expanded', expanded);
+  }
+  chips.forEach(function(ch){ ch.addEventListener('click', function(){
+    current = ch.dataset.filter; expanded = false;
+    chips.forEach(function(x){ x.setAttribute('aria-pressed', x === ch); });
+    render();
+  });});
+  toggle.addEventListener('click', function(){ expanded = !expanded; render(); });
+  render();
+
+  // 方案按鈕帶入合作類型
+  [].forEach.call(document.querySelectorAll('[data-plan]'), function(a){
+    a.addEventListener('click', function(){ document.getElementById('f-type').value = a.dataset.plan; });
+  });
+
+  // 複製 Email
+  document.getElementById('copy-mail').addEventListener('click', function(e){
+    var b = e.currentTarget;
+    function done(){ b.textContent = '已複製'; setTimeout(function(){ b.textContent = '複製'; }, 1800); }
+    try { navigator.clipboard.writeText(MAIL).then(done, function(){ selectMail(); }); } catch(_) { selectMail(); }
+    function selectMail(){ var r = document.createRange(); r.selectNodeContents(document.getElementById('mail-addr')); var s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+  });
+
+  // 表單送出
+  var form = document.getElementById('inquiry'), msg = document.getElementById('form-msg'), btn = document.getElementById('f-submit');
+  function show(type, text){ msg.className = 'form-msg ' + type; msg.textContent = text; msg.hidden = false; }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var missing = [].filter.call(form.querySelectorAll('[required]'), function(el){ return !el.value.trim(); });
+    if (missing.length) { show('err', '還有必填欄位沒填：' + missing.map(function(el){ return el.parentNode.firstChild.textContent.trim(); }).join('、')); missing[0].focus(); return; }
+    if (!form.email.checkValidity()) { show('err', 'Email 格式看起來不對，再檢查一下。'); form.email.focus(); return; }
+    var data = {}; new FormData(form).forEach(function(v, k){ data[k] = v; });
+    btn.disabled = true; btn.textContent = '送出中…';
+    fetch('/api/inquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+      .then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(){ form.reset(); show('ok', '收到了，謝謝！凱會用 Email 回覆你。'); })
+      .catch(function(){ show('err', '這次沒送出去。可以直接寄信到 ' + MAIL + '，內容一樣就好。'); })
+      .finally(function(){ btn.disabled = false; btn.textContent = '送出詢問'; });
+  });
+})();
+</script>
+</body>
+</html>

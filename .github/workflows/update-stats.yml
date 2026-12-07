@@ -1,0 +1,28 @@
+name: 更新自媒體數據
+on:
+  schedule:
+    - cron: "30 19 * * *"   # 每天台北時間 03:30
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/update-stats.mjs
+        env:
+          GOOGLE_SA_KEY: ${{ secrets.GOOGLE_SA_KEY }}
+          GA4_PROPERTY: ${{ secrets.GA4_PROPERTY }}
+          GSC_SITE: ${{ secrets.GSC_SITE }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      - name: 有變動才提交（Cloudflare Pages 會自動重新部署）
+        run: |
+          git config user.name "stats-bot"
+          git config user.email "stats-bot@users.noreply.github.com"
+          git diff --quiet || (git commit -am "自動更新數據 $(date +%F)" && git push)
