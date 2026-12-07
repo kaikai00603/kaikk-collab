@@ -1,4 +1,4 @@
-// 每天由 GitHub Actions 執行：抓近一年數據，改寫 tw/index.html 裡 data-stat 的數字。
+// 每天由 GitHub Actions 執行：抓近一年數據，改寫 tw/index.html 裡 data-stat 的數字，再同步到 en/、jp/。
 // 抓不到的項目保留原本的數字，不會變成 0。
 // 需要的 GitHub Secrets（見 README「自動更新數據」）：
 //   GOOGLE_SA_KEY   Google 服務帳戶 JSON（GA4、Search Console 唯讀）
@@ -85,3 +85,25 @@ for (const [k, v] of Object.entries(out)) {
 }
 writeFileSync(FILE, html);
 console.log("updated", changed, out);
+
+// 英文版、日文版：用中文版剛寫好的數字換算格式（萬 → M/K；日文同樣用万）
+const twVals = {};
+for (const m of html.matchAll(/data-stat="([a-z_]+)">([^<]*)</g)) twVals[m[1]] = m[2];
+const WAN = ["ga_views", "ga_views_month", "gsc_impr", "gsc_clicks", "social_total", "fb", "ig"];
+const trim = (x) => x.replace(/\.0+$/, "").replace(/(\.\d*?)0+$/, "$1");
+const en = (k, v) => {
+  if (k === "period") return v.replace(" 至 ", " to ");
+  if (!WAN.includes(k)) return v;
+  const n = Number(v.replace(/,/g, "")) * 10000;
+  if (n >= 1e7) return Math.round(n / 1e6) + "M";
+  if (n >= 1e6) return trim((n / 1e6).toFixed(2)) + "M";
+  if (n >= 1e3) return Math.round(n / 1e3) + "K";
+  return String(n);
+};
+const ja = (k, v) => (k === "period" ? v.replace(" 至 ", "〜") : v);
+for (const [dir, fmt] of [["en", en], ["jp", ja]]) {
+  const f = new URL(`../${dir}/index.html`, import.meta.url);
+  let h; try { h = readFileSync(f, "utf8"); } catch { continue; }
+  for (const [k, v] of Object.entries(twVals)) h = h.replace(new RegExp(`(data-stat="${k}">)[^<]*(<)`), (m, a, b) => a + fmt(k, v) + b);
+  writeFileSync(f, h);
+}
