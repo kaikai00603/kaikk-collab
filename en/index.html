@@ -77,6 +77,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
 .hero .tags span{font-size:.82rem;border:1px dashed var(--rose);color:var(--rose-ink);border-radius:999px;padding:2px 10px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero .creds{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:4px;font-weight:700;color:var(--ink)}
+.hero .creds li{display:flex;align-items:center;gap:8px}
+.hero .creds li::before{content:"";flex:none;width:9px;height:9px;background:#f0883e;transform:rotate(45deg);border-radius:1px}
+.social{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.social a{display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:0 16px;border-radius:999px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem;box-shadow:var(--shadow)}
+.social a:hover{border-color:var(--rose)}
+.social svg{width:18px;height:18px;fill:var(--rose-ink)}
 .hero-photo{position:relative;max-width:420px;width:100%;justify-self:center}
 .hero-photo .ph,.hero-photo img{aspect-ratio:4/5;width:100%;border-radius:22px;object-fit:cover}
 .hero-photo .stamp{position:absolute;left:-10px;bottom:22px;background:var(--card);border:2px dashed var(--line);border-radius:12px;padding:8px 14px;box-shadow:var(--shadow);font-size:.85rem;line-height:1.4}
@@ -220,12 +227,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-betw
     <div>
       <p class="hand">Taiwan's guide to Japan</p>
       <h1>Kai's <em>Travel Style Diary</em></h1>
-      <p class="lead">Written for Taiwanese travelers heading to Japan: where to eat, where to stay, how to shop for less and how to get around. Blog, Facebook and Instagram run together, so your brand shows up while people are planning their trip.</p>
+      <p class="lead">Travel and food guides to Japan and Taiwan<br>Where to eat, where to stay, how to shop smart and how to get around<br>Shared across a self-run blog, Facebook and Instagram Reels, and long-form YouTube videos</p>
+      <ul class="creds"><li>Hiroshima Tourism Ambassador, 2024, 2025 and 2026</li><li>Press trips to Japan, Thailand, Morocco, Guam and Hawai'i</li></ul>
       <div class="tags"><span>Japan travel</span><span>Dining</span><span>Hotels</span><span>Drugstore &amp; beauty</span><span>Coupon guides</span><span>Tech &amp; fashion</span></div>
       <div class="ctas">
         <a class="btn btn-main" href="#contact">Contact</a>
         <a class="btn btn-sub" href="#works">See work</a>
       </div>
+      <nav class="social" aria-label="Social links"><a href="https://kaikk.tw/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Blog</a><a href="https://www.facebook.com/kaikai00603" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V11H7v4h3v7h4v-7h3l.5-4H14V8.8c0-.5.3-.8.8-.8z"/></svg>Facebook</a><a href="https://www.instagram.com/kaikai00603/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM17.3 5.4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>Instagram</a><a href="https://www.youtube.com/@kaikai00603" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z"/></svg>YouTube</a></nav>
     </div>
     <div class="hero-photo">
       <img src="/assets/img/kai-portrait.webp" alt="Portrait of Kai" width="800" height="1000" fetchpriority="high" decoding="async">
