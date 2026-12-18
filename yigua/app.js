@@ -69,13 +69,15 @@ function castByNumbers(a, b, c) {
   return { ben, bian, hu, moving, bits, tiTri, yongTri, rel: relation(tiTri.el, yongTri.el) };
 }
 
-function castByTime(date) {
+function castByMoment(date, holdMs) {
+  // 梅花易數：年月日時為本，加上默念的時長（以 0.1 秒計）與放開當下的秒數，作為起卦之數
   const L = lunarParts(date);
   const base = (L.yearIdx + 1) + L.month + L.day;
-  const total = base + (L.hourIdx + 1);
-  const r = castByNumbers(base, total, total);
-  r.method = `${BRANCHES[L.yearIdx]}年 ${L.month}月 ${L.day}日 ${BRANCHES[L.hourIdx]}時起卦`;
-  r.slot = `${L.year}-${L.month}-${L.day}-${L.hourIdx}`;
+  const hold = Math.max(1, Math.round(holdMs / 100));
+  const sec = date.getSeconds() + 1;
+  const r = castByNumbers(base + hold, base + (L.hourIdx + 1) + sec, base + (L.hourIdx + 1) + hold + sec);
+  r.method = `${BRANCHES[L.yearIdx]}年 ${L.month}月 ${L.day}日 ${BRANCHES[L.hourIdx]}時・默念 ${(holdMs / 1000).toFixed(1)} 秒起卦`;
+  r.slot = `${L.year}-${L.month}-${L.day}-${L.hourIdx}-${hold}-${sec}`;
   return r;
 }
 
@@ -97,11 +99,11 @@ function yaoLabel(hex, moving) {
   return hex.yao[moving - 1];
 }
 
-function render(r, question, repeated) {
+function render(r, question) {
   current = { ...r, question };
   const y = yaoLabel(r.ben, r.moving);
   $("#result").innerHTML = `
-    <p class="method">${r.method}${repeated ? "　此時辰已起過卦，一事不二占" : ""}</p>
+    <p class="method">${r.method}</p>
     ${question ? `<p class="question">所問：${escapeHtml(question)}</p>` : ""}
     ${hexSvg(r.bits, r.moving)}
     <p class="hex-no">第 ${r.ben.n} 卦</p>
@@ -259,17 +261,26 @@ function escapeHtml(s) {
 async function init() {
   HEX = await (await fetch("data/hexagrams.json")).json();
   fetch("/api/yigua/reading").then((r) => r.json()).then((d) => { AI_READY = Boolean(d.ready); }).catch(() => {});
-  $("#cast").onclick = () => {
-    const now = new Date();
-    const r = castByTime(now);
+  // 按住默念，放開起卦
+  const btn = $("#cast");
+  let downAt = 0;
+  const start = (e) => { e.preventDefault(); downAt = performance.now(); btn.classList.add("holding"); };
+  const end = (e) => {
+    if (!downAt) return;
+    e.preventDefault();
+    const holdMs = performance.now() - downAt;
+    downAt = 0;
+    btn.classList.remove("holding");
+    const r = castByMoment(new Date(), holdMs);
     const q = $("#q").value.trim();
-    const repeated = localStorage.getItem("last-slot") === r.slot && localStorage.getItem("last-q") === q;
-    localStorage.setItem("last-slot", r.slot);
-    localStorage.setItem("last-q", q);
     track("cast");
-    $("#cast").classList.add("pressed");
-    setTimeout(() => { $("#cast").classList.remove("pressed"); render(r, q, repeated); }, 650);
+    btn.classList.add("pressed");
+    setTimeout(() => { btn.classList.remove("pressed"); render(r, q); }, 650);
   };
+  btn.addEventListener("pointerdown", start);
+  btn.addEventListener("pointerup", end);
+  btn.addEventListener("pointerleave", () => { if (downAt) btn.classList.remove("holding"); downAt = 0; });
+  btn.addEventListener("contextmenu", (e) => e.preventDefault());
   $("#open-book").onclick = showBook;
   $("#cast-num").onclick = () => {
     const a = parseInt($("#n1").value, 10), b = parseInt($("#n2").value, 10);
@@ -279,7 +290,7 @@ async function init() {
     r.method = `報數 ${a}、${b}，${BRANCHES[L.hourIdx]}時起卦`;
     r.slot = `num-${a}-${b}-${Date.now()}`;
     track("cast_num");
-    render(r, $("#q").value.trim(), false);
+    render(r, $("#q").value.trim());
   };
 }
 init();
