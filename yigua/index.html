@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>一念一卦｜遇到選擇，先問一卦</title>
+<meta name="description" content="心裡想著你的問題，按一下就起卦。梅花易數時間起卦，古文卦辭配上白話解說，每月免費一次 AI 深解。">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4a3326">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section id="home">
+    <p class="brand">一念一卦</p>
+    <div class="taiji" aria-hidden="true"></div>
+    <h1>心裡想著你的問題</h1>
+    <p class="lead">按住按鈕默念，放開，卦就起了。</p>
+    <input id="q" maxlength="60" placeholder="想問的事（可不填）" autocomplete="off">
+    <button id="cast" class="cast">起卦</button>
+    <details class="advanced">
+      <summary>報數起卦</summary>
+      <p class="hint">憑直覺想兩個數字</p>
+      <div class="nums">
+        <input id="n1" inputmode="numeric" placeholder="第一個數">
+        <input id="n2" inputmode="numeric" placeholder="第二個數">
+        <button id="cast-num" class="ghost">起卦</button>
+      </div>
+    </details>
+    <button id="open-book" class="link">卦例簿</button>
+  </section>
+
+  <section id="result" hidden></section>
+
+  <footer>
+    <p>梅花易數時間起卦・卦辭出自《周易》・解卦僅供參考</p>
+  </footer>
+</main>
+<div id="modal" class="modal" hidden><div class="sheet" id="modal-body"></div></div>
+<script src="app.js" defer></script>
+</body>
+</html>
